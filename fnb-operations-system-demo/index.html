@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invoice ERP & Multi-Branch Sales Dashboard — Demo by Firoz Ali</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b241d;color:#f5efe4}
+.wrap{max-width:1100px;margin:auto;padding:28px 18px 60px}
+.badge{display:inline-block;background:#c9a45c;color:#10231c;font-weight:700;padding:6px 12px;border-radius:999px;font-size:13px}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.1;margin:14px 0 8px}.sub{color:#d8cfb8;font-size:17px;max-width:820px}
+.warn{background:#fff3cd;color:#5c4300;border:2px solid #c9a45c;border-radius:14px;padding:14px 16px;margin:20px 0;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
+.card{background:#ffffff12;border:1px solid #c9a45c55;border-radius:16px;padding:18px}.card b{color:#e8c87a;font-size:18px}
+.kpi{font-size:34px;font-weight:800;color:#fff}.lbl{color:#cfc4a6;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+table{width:100%;border-collapse:collapse;background:#fff;color:#14201b;border-radius:14px;overflow:hidden;margin:10px 0 24px}
+th{background:#14532d;color:#fff;text-align:left;padding:11px}td{padding:10px 11px;border-bottom:1px solid #e5e0d0}
+.pill{padding:3px 10px;border-radius:999px;font-weight:700;font-size:12px}.pay{background:#dcfce7}.hold{background:#fef9c3}.miss{background:#fee2e2}
+h2{margin-top:34px;color:#e8c87a}ol li,ul li{margin:8px 0;line-height:1.55}
+a{color:#e8c87a}.foot{color:#bdb29a;font-size:14px;margin-top:36px}
+.bar{height:12px;background:#ffffff22;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#2f9e6e,#e8c87a)}
+</style></head><body><div class="wrap">
+<span class="badge">LIVE DEMO · DUMMY DATA ONLY</span>
+<h1>Invoice ERP &amp; Multi-Branch Sales Dashboard</h1>
+<p class="sub">An F&amp;B operations system designed, specified and validated by <b>Firoz Ali</b> — Digital Operations &amp; Systems Specialist. Built with AI-assisted development tools under my process design, controls and acceptance testing. I do not claim to hand-write code; my skill is operations design, data logic and control thinking.</p>
+<div class="warn">⚠️ Dummy-data disclaimer: Every branch, supplier, amount and figure on this page is synthetic demo data. This is NOT company data. The real system, its URL and all real figures are confidential and intentionally excluded.</div>
+
+<div class="grid">
+<div class="card"><div class="lbl">Demo branches</div><div class="kpi">8</div>Branch 1–8 (demo names)</div>
+<div class="card"><div class="lbl">Invoice states</div><div class="kpi">3</div>PAY · HOLD · PROOF MISSING</div>
+<div class="card"><div class="lbl">Proof gate</div><div class="kpi">3-way</div>Invoice + GRN + entry match</div>
+<div class="card"><div class="lbl">Brief cadence</div><div class="kpi">Daily</div>Plain-language decision brief</div>
+</div>
+
+<h2>1 · Invoice control — no proof, no payment</h2>
+<table><tr><th>Invoice</th><th>Supplier (demo)</th><th>Amount (demo)</th><th>Status</th><th>Proof</th></tr>
+<tr><td>INV-001</td><td>Supplier A</td><td>1,000</td><td><span class="pill pay">PAY</span></td><td>GRN matched</td></tr>
+<tr><td>INV-002</td><td>Supplier B</td><td>2,500</td><td><span class="pill miss">PROOF MISSING</span></td><td>No GRN — payment blocked</td></tr>
+<tr><td>INV-003</td><td>Supplier C</td><td>750</td><td><span class="pill hold">HOLD</span></td><td>Price mismatch — review</td></tr></table>
+
+<h2>2 · Sales command — branch, channel, discount, voids</h2>
+<table><tr><th>Branch (demo)</th><th>Orders</th><th>Net sales (demo)</th><th>Discount</th><th>Health</th></tr>
+<tr><td>Branch 1</td><td>320</td><td>7,200</td><td>6.1%</td><td><div class="bar"><i style="width:92%"></i></div></td></tr>
+<tr><td>Branch 2</td><td>210</td><td>4,300</td><td>9.4%</td><td><div class="bar"><i style="width:64%"></i></div></td></tr>
+<tr><td>Branch 3</td><td>150</td><td>2,900</td><td>7.2%</td><td><div class="bar"><i style="width:78%"></i></div></td></tr></table>
+
+<h2>3 · Menu economics — true margin per cup</h2>
+<p>Price sits on the main product; recipe cost sits on modifier options. Joining product + modifier cost turns a fake “zero cost” into real margin.</p>
+<table><tr><th>Product (demo)</th><th>Size</th><th>Price</th><th>Unit cost</th><th>Margin</th></tr>
+<tr><td>Coffee of the Day</td><td>7oz</td><td>8</td><td>0.65</td><td>~92%</td></tr>
+<tr><td>Coffee of the Day</td><td>12oz</td><td>10</td><td>1.25</td><td>~88%</td></tr>
+<tr><td>Hot Chocolate</td><td>9oz</td><td>14</td><td>3.30</td><td>~76%</td></tr></table>
+
+<h2>How I worked — my exact role</h2>
+<ol>
+<li><b>Mapped the as-is flow</b> with warehouse, branch and finance stakeholders: GRN → POS purchase entry → automated sheets → invoice register → payment board.</li>
+<li><b>Defined the controls:</b> three-way proof gate, discount authority, void review, missing-proof as a visible state.</li>
+<li><b>Wrote functional requirements, SOPs and entry checklists</b> so one operator can run it the same way every day.</li>
+<li><b>Specified the sales command view:</b> branch · channel · discount · voids · daypart · menu margin, with a daily plain-language brief on top.</li>
+<li><b>Validated every change against live operations</b> and set a success number for each recommendation, re-checked next report: stop, fix or scale.</li>
+</ol>
+
+<h2>Skills this evidences</h2>
+<ul><li>Business analysis · Process mapping · Internal controls</li>
+<li>Invoice management · Supplier payments · Data reconciliation</li>
+<li>Foodics POS · Odoo ERP (functional) · Multi-branch operations</li>
+<li>Sales reporting · Menu engineering · SOP documentation</li></ul>
+
+<p class="foot">Demo by Firoz Ali · Synthetic data only · Real company data, names and figures are confidential and not shown here.</p>
+</div></body></html>

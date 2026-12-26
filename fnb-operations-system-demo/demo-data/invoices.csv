@@ -1,0 +1,4 @@
+invoice_id,supplier,amount_demo,status,proof
+INV-001,Supplier A,1000,PAY,GRN matched
+INV-002,Supplier B,2500,PROOF MISSING,No GRN
+INV-003,Supplier C,750,HOLD,Price mismatch
