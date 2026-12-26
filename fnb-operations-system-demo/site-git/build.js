@@ -1,0 +1,1 @@
+const fs=require('fs');fs.mkdirSync('dist',{recursive:true});let n=0;for(let i=0;i<6;i++){const b=JSON.parse(fs.readFileSync('bundle'+i+'.json','utf8'));for(const [f,x] of Object.entries(b)){fs.writeFileSync('dist/'+f,Buffer.from(x,'base64'));n++}}console.log('wrote',n);
